@@ -63,3 +63,10 @@
 ***
 ## Блоковые теги
 ### h1,h2,h3,h4,h5,h6
+
+
+***
+## Горячие клавиши VS Code
+Ссылка - https://code.visualstudio.com/docs/getstarted/keybindings
+
+![shortcuts_vscode](https://github.com/klxfe/web-courses/assets/96519009/2ec7ca67-4e0b-4b41-a274-741379c9c308)
