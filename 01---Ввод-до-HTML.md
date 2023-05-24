@@ -41,3 +41,7 @@
 * поддерживает исходные аудио и видео файлы без дополнительных плагинов
 
 `<!DOCTYPE html>`
+Пример определения DOCTYPE HTML 4.01
+`<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">`
+
+Подробнее - https://www.w3schools.com/tags/tag_doctype.asp
