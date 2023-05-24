@@ -101,8 +101,11 @@
 * href= кудав едет ссылка
 * target= _blank, _self, _top, _parent
 * По дефолту ссылка синего цвета и с линией, можно изменить в CSS
+
 Пример:
+
 `<a href="http://google.com" target="_blank">Google</a>`
+
 ### img
 ### span
 
