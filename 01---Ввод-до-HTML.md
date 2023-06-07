@@ -114,7 +114,7 @@
 *Добавим еще тему
 `<a href="mailto:nguv03@vse.cz?subject=Hello%20Jim">Email me!</a>`
 
-* Добавим тело сообщения 
+*Добавим тело сообщения 
 `<a href="mailto:nguv03@vse.cz?subject=Hello%20Jim&body=Greetings">Email me!</a>`
 
 ### img
