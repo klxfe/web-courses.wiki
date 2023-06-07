@@ -119,9 +119,7 @@
 
 ### Навигация внутри документа
 `<h2 id="chapter-01">Chapter1</h2>
-
 ...
-
 <a href="#chapter-01">Go to Chapter 1</a>`
 
 ### img
