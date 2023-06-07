@@ -108,8 +108,8 @@
 `<a href="http://google.com" target="_blank">Google</a>`
 
 * Ссылка на email
-`<!-- Откроет стандартную почту и создаст пустой шаблон письма пользователю,указанному в ссылке -->
-<a href="mailto:nguv03@vse.cz">Email me!</a>
+<!-- Откроет стандартную почту и создаст пустой шаблон письма пользователю,указанному в ссылке -->
+`<a href="mailto:nguv03@vse.cz">Email me!</a>`
 
 <!-- Добавим еще тему -->
 <a href="mailto:nguv03@vse.cz?subject=Hello%20Jim">Email me!</a>
