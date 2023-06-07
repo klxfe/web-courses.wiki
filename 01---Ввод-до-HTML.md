@@ -102,9 +102,20 @@
 * target= _blank, _self, _top, _parent
 * По дефолту ссылка синего цвета и с линией, можно изменить в CSS
 
+
 Пример:
 
 `<a href="http://google.com" target="_blank">Google</a>`
+
+* Ссылка на email
+`<!-- Откроет стандартную почту и создаст пустой шаблон письма пользователю,указанному в ссылке -->
+<a href="mailto:nguv03@vse.cz">Email me!</a>
+
+<!-- Добавим еще тему -->
+<a href="mailto:nguv03@vse.cz?subject=Hello%20Jim">Email me!</a>
+
+<!-- Добавим тело сообщения -->
+<a href="mailto:nguv03@vse.cz?subject=Hello%20Jim&body=Greetings">Email me!</a>`
 
 ### img
 * image - картинка
