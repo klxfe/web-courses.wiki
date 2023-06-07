@@ -107,7 +107,7 @@
 
 `<a href="http://google.com" target="_blank">Google</a>`
 
-* Ссылка на email
+###Ссылка на email
 * Откроет стандартную почту и создаст пустой шаблон письма пользователю,указанному в ссылке 
 `<a href="mailto:nguv03@vse.cz">Email me!</a>`
 
@@ -116,6 +116,13 @@
 
 * Добавим тело сообщения 
 `<a href="mailto:nguv03@vse.cz?subject=Hello%20Jim&body=Greetings">Email me!</a>`
+
+### Навигация внутри документа
+`<h2 id="chapter-01">Chapter1</h2>
+
+...
+
+<a href="#chapter-01">Go to Chapter 1</a>`
 
 ### img
 * image - картинка
