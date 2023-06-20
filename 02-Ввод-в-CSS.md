@@ -4,7 +4,11 @@ CSS — Cascading Style Sheets — это каскадные таблицы ст
 ## Примеры записи CSS в HTML документе
 
 Пример HTML документа
+
+
 ![image](https://github.com/klxfe/web-courses/assets/96519009/7bac6710-6bf4-4b0f-8386-f17f6b74884d)
 
 Как этот код выглядит в браузере:
+
+
 ![image](https://github.com/klxfe/web-courses/assets/96519009/242f1431-0cbe-4ac8-aa96-d4d1f9fc4db9)
