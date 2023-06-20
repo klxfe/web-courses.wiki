@@ -65,8 +65,24 @@ CSS — Cascading Style Sheets — это каскадные таблицы ст
 
 * Можно объявлять несколько классов для элемента `<p class="text home">`
 
-* Вы сделать так, что класс должен влиять только на определенные элементы HTML.
-  Пример : `p.center {`
+* Вы сделать так, что класс должен влиять только на определенные элементы HTML: `p.center {`
+
 ### CSS Universal Selector
+
+![image](https://github.com/klxfe/web-courses/assets/96519009/45e5314d-c099-4759-82db-ab36201f416e)
+
+* Данная запись применит этот встиль на ВСЕ элементы HTML
+
 ### CSS Grouping Selector
+
+* Селектор группировки выбирает все элементы HTML с одинаковыми определениями стиля.
+
+* Пример первого варианта записи:
+
+![image](https://github.com/klxfe/web-courses/assets/96519009/20a1922f-9dee-48ed-88a1-8fcfc60ef4e3)
+
+* Та же запись,только более короткая
+
+![image](https://github.com/klxfe/web-courses/assets/96519009/63c70f31-7873-46b1-9421-09a8accb6962)
+
 
