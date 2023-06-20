@@ -71,7 +71,7 @@ CSS — Cascading Style Sheets — это каскадные таблицы ст
 
 ![image](https://github.com/klxfe/web-courses/assets/96519009/45e5314d-c099-4759-82db-ab36201f416e)
 
-* Данная запись применит этот встиль на ВСЕ элементы HTML
+* Данная запись применит этот стиль на ВСЕ элементы HTML
 
 ### CSS Grouping Selector
 
