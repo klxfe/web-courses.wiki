@@ -35,3 +35,6 @@ CSS — Cascading Style Sheets — это каскадные таблицы ст
 
 ![image](https://github.com/klxfe/web-courses/assets/96519009/9a40c32e-d376-4852-93a0-f1ed029c5a20)
 
+## CSS селекторы
+**Селекторы CSS используются для «поиска» (или выбора) элементов HTML, которые вы хотите стилизовать.
+
