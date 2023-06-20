@@ -58,6 +58,12 @@ CSS — Cascading Style Sheets — это каскадные таблицы ст
 
 * Чтобы выбрать элемент с определенным id, пишем символ решетки (#), за которым следует сам id.
 ### CSS class Selector
+
+В этом примере все элементы HTML с class="center" будут красными и выровнены по центру:
+
+![image](https://github.com/klxfe/web-courses/assets/96519009/d84e9127-4c42-446a-869e-a9b7b5a64369)
+
+* Можно объявлять несколько классов для элемента `<p class="text home">`
 ### CSS Universal Selector
 ### CSS Grouping Selector
 
